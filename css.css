@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  font-family: sans-serif;
+  color: black;
+}
+
+.wrapper {
+  text-align: center;
+}
+
+#counter {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 24px;
+  padding: 20px 40px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  outline: none;
+}
+
+button:hover {
+  background-color: darkorange;
+}
+
+button:active {
+  transform: none;
+}
